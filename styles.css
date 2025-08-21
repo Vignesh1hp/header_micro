@@ -1,0 +1,320 @@
+/* css Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  font-family: "Segoe UI", "SegoeUI", "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
+}
+
+/* header styles */
+
+header {
+  height: 54px;
+  line-height: 25px;
+  width: 100%;
+  /* border-bottom: 1px solid black; */
+  padding: 12px 190px;
+}
+
+.logo {
+  float: left;
+  margin-right: 30px;
+}
+
+nav ul li {
+  display: inline;
+  padding: 8px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 13px;
+  color: #262626;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* main section styling */
+.main-image-section {
+  background: url("./assets/main.avif");
+  width: 100%;
+  height: 600px;
+  position: relative;
+}
+
+.main-image-section .content {
+  position: absolute;
+  top: 28%;
+  left: 7%;
+  width: 700px;
+  padding: 48px;
+}
+
+.content h2 {
+  font-size: 2.3125rem;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+}
+
+.content p {
+  margin-bottom: 1.5rem;
+  word-spacing: 4px;
+  line-height: 24px;
+}
+
+.content button {
+  background: #0067b8;
+  color: white;
+  font-weight: 600;
+  padding: 10px 12px;
+  border: 2px;
+  margin: 8px 0px;
+  border-radius: 0.125rem;
+  cursor: pointer;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.content button:hover {
+  background: #005ca1;
+}
+
+/* product category styling */
+
+.products-category {
+  width: 50%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.product {
+  display: inline-block;
+  padding: 16px 24px;
+}
+
+.product img {
+  margin-bottom: 10px;
+}
+
+.product a {
+  display: block;
+  color: #0067b8;
+  font-weight: 600;
+}
+
+/* game pass styling */
+.game-pass-section {
+  background: url("./assets/gamepass.avif");
+  width: 83%;
+  padding: 0px 60px;
+  height: 600px;
+  position: relative;
+  margin: 0 auto 80px auto;
+}
+
+.game-section-info {
+  position: absolute;
+  top: 35%;
+  color: white;
+  width: 550px;
+  left: 7%;
+}
+
+.game-section-info h2 {
+  font-size: 2.3125rem;
+  margin-bottom: 20px;
+}
+
+.game-section-info p {
+  margin-bottom: 20px;
+  word-spacing: 4px;
+  line-height: 24px;
+}
+
+.game-section-info button {
+  background: #0067b8;
+  color: white;
+  font-weight: 600;
+  padding: 10px 12px;
+  border: 2px;
+  margin: 8px 0px;
+  border-radius: 0.125rem;
+  cursor: pointer;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.game-section-info button:hover {
+  background: #005ca1;
+}
+
+.content-card-container {
+  height: 600px;
+  width: 90%;
+  margin: 0 auto;
+  margin: 0px 20px 0px 160px;
+}
+
+.content-card-container h1 {
+  font-size: 37px;
+  margin-bottom: 20px;
+}
+
+.content-card-container .content-card {
+  float: left;
+  width: 380px;
+  padding: 0px 10px;
+  height: 470px;
+  margin: 0 auto;
+  margin-right: 1%;
+  border-radius: 4px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  position: relative;
+}
+
+.content-card-container .content-card h2 {
+  font-size: 29px;
+  margin-bottom: 16px;
+  font-weight: 600;
+  padding: 24px 24px 0px 24px;
+}
+
+.content-card-container .content-card p {
+  font-weight: 400;
+  font-size: 16px;
+  overflow-wrap: break-word;
+  padding: 0px 24px;
+  line-height: 24px;
+}
+
+.content-card-container .content-card button {
+  background: #0067b8;
+  color: white;
+  font-weight: 600;
+  padding: 10px 12px;
+  border: 2px;
+  margin: 8px 0px;
+  border-radius: 0.125rem;
+  cursor: pointer;
+  font-size: 1rem;
+  text-align: center;
+  margin: 24px;
+  position: absolute;
+  bottom: 0;
+}
+
+.content-card-container .content-card button:hover {
+  background: #005ca1;
+}
+
+/* .content-card img {
+  display: block;
+  margin:10px auto 0 auto;
+} */
+
+.social-media-section {
+  width: 85%;
+  height: 50px;
+  margin: 0 auto;
+}
+
+.social-media-section h2 {
+  font-size: 16px;
+  font-weight: 100;
+  display: inline;
+  padding-top: 0px;
+  padding-bottom: 20px;
+}
+
+.social-media-section .social-icon-links {
+  display: inline;
+  padding: 0px 20px 0px 20px;
+}
+
+/* Footer Section */
+footer {
+  background: #f2f2f2;
+  padding: 40px 60px 20px;
+  color: #333;
+}
+
+.footer-container {
+  width: 100%;
+  overflow: hidden; /* clears float */
+  margin-left:150px;
+  margin-right: 0px;
+}
+
+.footer-column {
+  float: left;
+  width: 12%; /* 5 columns fit side by side */
+  margin-right: 2%;
+  line-height: 22px;
+ 
+}
+
+.footer-column h4 {
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color:#616161;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color:#616161;
+  font-size: 11px;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  clear: both;
+  /* border-top: 1px solid #ddd; */
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 12px;
+  color:#616161;
+  overflow: hidden;
+}
+
+.footer-left {
+  float: left;
+  /* padding-left: 80px; */
+}
+
+.footer-right {
+  float: right;
+}
+
+.footer-right a,
+.footer-left a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #666;
+}
+
+.footer-right a:hover,
+.footer-left a:hover {
+  text-decoration: underline;
+}
